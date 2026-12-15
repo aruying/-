@@ -4,6 +4,7 @@ services:
     name: extraction-brawl
     runtime: node
     plan: free
+    rootDir: extraction-brawl
     buildCommand: npm install
     startCommand: node server.js
     healthCheckPath: /healthz
