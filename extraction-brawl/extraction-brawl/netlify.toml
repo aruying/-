@@ -1,0 +1,3 @@
+# Netlify: ゲーム画面(public フォルダ)だけを公開します。対戦サーバーは別の場所(Render など)に置きます。
+[build]
+  publish = "public"

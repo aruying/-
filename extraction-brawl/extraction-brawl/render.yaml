@@ -1,0 +1,9 @@
+# Render.com の「Blueprint」用設定。GitHub につないで New > Blueprint を選ぶと、この内容で自動作成されます。
+services:
+  - type: web
+    name: extraction-brawl
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
